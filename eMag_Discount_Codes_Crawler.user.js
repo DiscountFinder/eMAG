@@ -1,9 +1,12 @@
 // ==UserScript==
 // @name         eMAG Discount Codes Crawler
-// @namespace    http://tampermonkey.net/
-// @version      16.2
+// @namespace    https://discountfinder.github.io/eMAG/
+// @version      16.3
 // @description  eMAG Discount Codes Crawler
 // @author       BadanUK
+// @homepageURL  https://discountfinder.github.io/eMAG/eMag_Discount_Codes_Crawler.user.js
+// @updateURL    https://discountfinder.github.io/eMAG/eMag_Discount_Codes_Crawler.user.js
+// @downloadURL  https://discountfinder.github.io/eMAG/eMag_Discount_Codes_Crawler.user.js
 // @match        https://www.emag.ro*
 // @match        https://www.emag.ro/homepage*
 // @match        https://www.emag.ro/cart*
