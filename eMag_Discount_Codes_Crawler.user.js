@@ -3,7 +3,7 @@
 // @namespace    https://discountfinder.github.io/eMAG/
 // @version      17.1
 // @description  eMAG Discount Codes Crawler
-// @author       BadanUK
+// @author       BadanUK1 On Telegram
 // @homepageURL  https://discountfinder.github.io/eMAG/eMag_Discount_Codes_Crawler.user.js
 // @updateURL    https://discountfinder.github.io/eMAG/eMag_Discount_Codes_Crawler.user.js
 // @downloadURL  https://discountfinder.github.io/eMAG/eMag_Discount_Codes_Crawler.user.js
