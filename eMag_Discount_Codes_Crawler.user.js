@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         eMAG Discount Codes Crawler
 // @namespace    https://discountfinder.github.io/eMAG/
-// @version      16.4
+// @version      16.5
 // @description  eMAG Discount Codes Crawler
 // @author       BadanUK
 // @homepageURL  https://discountfinder.github.io/eMAG/eMag_Discount_Codes_Crawler.user.js
